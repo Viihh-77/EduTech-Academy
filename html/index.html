@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter&family=Poppins&display=swap" rel="stylesheet"> 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+          --font-titulo: "Poppins", sans-serif;
+          --font-corpo: "Inter", sans-serif;
+      
+          --color-bg: #F9F9F9;
+          --color-text: #1E1E1E;
+          --color-muted: #6B7280;
+          --color-primary: #0077CC;
+          --color-primary-hover: #005FA3;
+          --color-card: #FFFFFF;
+          --color-border: #E0E0E0;
+        }
+      
+        .dark {
+          --color-bg: #1E1E1E;
+          --color-text: #F9F9F9;
+          --color-muted: #A1A1AA;
+          --color-primary: #4DA6FF;
+          --color-primary-hover: #66BFFF;
+          --color-card: #2C2C2C;
+          --color-border: #444444;
+        }
+      </style>
+      
+    
+</head>
+<body class="font-corpo bg-bg text-text">
+
+    <header class="flex items-center justify-between p-4">
+
+        <div class="flex items-center gap-2">
+            <img class="w-8 h-8" src="/assets/logo.svg" alt="Logo">
+            <span class="font-titulo text-primary font-extrabold text-lg">EduTech Academy</span>            
+        </div>
+
+        <img class="w-6 h-6" src="/assets/menu.svg" alt="Menu hamburguer">
+
+    </header>
+
+    <div class="h-px bg-border"></div>
+
+    <main class="m-4">
+        <!-- Section de destaque -->
+        <section>
+            <h1 class="font-titulo text-3xl font-bold text-center mb-4 mt-8">Construa Seu Futuro com a EduTech Academy</h1>
+            <p class="text-muted text-center text-base mb-8">Cursos de alta qualidade para impulsionar sua carreira e transformar sua vida profissional</p>
+        </section>
+
+        <!-- Section de cursos -->
+        <section>
+            <h2 class="font-titulo text-lg font-bold mb-6">Nossos Cursos</h2>
+
+            <div class="">
+                <!-- Card 1 -->
+                <article class="border border-border rounded-lg overflow-hidden">
+                    <img src="/assets/fullstack.jpg" alt="Desenvolvimento web fullstack">
+
+                    <div class="p-6">
+                        <h3 class="font-titulo font-bold">Desenvolvimento Web Fullstack</h3>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/clock.svg" alt="icone de relogio">
+                            <p class="text-muted text-sm">120 horas</p>
+                        </div>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/map-pin.svg" alt="icone de localização">
+                            <p class="text-muted text-sm">EAD</p>
+                        </div>
+
+                        <button class="bg-primary text-card rounded-sm w-full text-sm mt-6 p-2">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="border border-border rounded-lg overflow-hidden">
+                    <img src="/assets/data-science.jpg" alt="Data Science & Machine Learning">
+
+                    <div class="p-6">
+                        <h3 class="font-titulo font-bold">Data Science & Machine Learning</h3>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/clock.svg" alt="icone de relogio">
+                            <p class="text-muted text-sm">100 horas</p>
+                        </div>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/map-pin.svg" alt="icone de localização">
+                            <p class="text-muted text-sm">Presencial</p>
+                        </div>
+
+                        <button class="bg-primary text-card rounded-sm w-full text-sm mt-6 p-2">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <!-- Card-3 -->
+                <article class="border border-border rounded-lg overflow-hidden">
+                    <img src="/assets/marketing.jpg" alt="Marketing Digital & SEO">
+
+                    <div class="p-6">
+                        <h3 class="font-titulo font-bold">Marketing Digital & SEO</h3>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/clock.svg" alt="icone de relogio">
+                            <p class="text-muted text-sm">80 horas</p>
+                        </div>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/map-pin.svg" alt="icone de localização">
+                            <p class="text-muted text-sm">EAD</p>
+                        </div>
+
+                        <button class="bg-primary text-card rounded-sm w-full text-sm mt-6 p-2">Ver detalhes</button>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="border border-border rounded-lg overflow-hidden">
+                    <img src="/assets/ux-design.jpg" alt="UX/UI Design">
+
+                    <div class="p-6">
+                        <h3 class="font-titulo font-bold">UX/UI Design</h3>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/clock.svg" alt="icone de relogio">
+                            <p class="text-muted text-sm">90 horas</p>
+                        </div>
+
+                        <div class="flex items-center gap-1">
+                            <img class="h-4 w-4" src="/assets/map-pin.svg" alt="icone de localização">
+                            <p class="text-muted text-sm">Presencial</p>
+                        </div>
+
+                        <button class="bg-primary text-card rounded-sm w-full text-sm mt-6 p-2">Ver detalhes</button>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
