@@ -58,10 +58,10 @@
         </section>
 
         <!-- Section de cursos -->
-        <section>
+        <section class="mb-12">
             <h2 class="font-titulo text-lg font-bold mb-6">Nossos Cursos</h2>
 
-            <div class="">
+            <div class="grid gap-6">
                 <!-- Card 1 -->
                 <article class="border border-border rounded-lg overflow-hidden">
                     <img src="/assets/fullstack.jpg" alt="Desenvolvimento web fullstack">
@@ -148,6 +148,95 @@
             </div>
 
         </section>
+
+        <!-- Section Matricula -->
+        <Section>
+            <h2 class="font-titulo text-xl font-semibold mb-4">Matrícula</h2>
+
+            <!-- Card formulario -->
+            <div class="border border-border bg-card rounded-xl p-4 max-w-xl">
+                <p class="mb-4 font-bold text-lg">Formulário de Matrícula</p>
+
+                <form class="space-y-3 max-w-xl">
+                    <!-- Nome -->
+                    <div>
+                        <label class="block mb-1 font-medium">Nome Completo *</label>
+                        <input type="text" placeholder="Digite seu nome completo" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block mb-1 font-medium">Email *</label>
+                        <input type="email" placeholder="Digite seu email" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Telefone -->
+                    <div>
+                        <label class="block mb-1 font-medium">Telefone *</label>
+                        <input type="tel" placeholder="(00) 00000-0000" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- CPF -->
+                    <div>
+                        <label class="block mb-1 font-medium">CPF *</label>
+                        <input type="text" placeholder="000.000.000-00" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Curso -->
+                    <div>
+                        <label class="block mb-1 font-medium">Curso Desejado *</label>
+                        <select class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                            <option value="" disabled selected>Selecione um curso</option>
+                            <option>Desenvolvimento Web Fullstack</option>
+                            <option>UI/UX Design</option>
+                            <option>Marketing Digital</option>
+                        </select>
+                    </div>
+
+                    <!-- CEP -->
+                    <div>
+                        <label class="block mb-1 font-medium">CEP *</label>
+                        <input type="text" placeholder="00000-000" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Rua -->
+                    <div>
+                        <label class="block mb-1 font-medium">Rua *</label>
+                        <input type="text" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Bairro -->
+                    <div>
+                        <label class="block mb-1 font-medium">Bairro *</label>
+                        <input type="text" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Cidade -->
+                    <div>
+                        <label class="block mb-1 font-medium">Cidade *</label>
+                        <input type="text" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <!-- Estado -->
+                    <div>
+                        <label class="block mb-1 font-medium">Estado *</label>
+                        <input type="text" required class="w-full border border-border rounded-lg p-2 bg-card focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+
+                    <button type="submit" class="w-full bg-primary text-white py-2 rounded-lg font-medium hover:bg-primary-hover transition">
+                        Enviar Matrícula
+                    </button>
+                </form>
+            </div>
+        </Section>
+
+        <!-- Section Barra Lateral -->
+        <Section>
+            <article>
+                <h3>Áreas do Conhecimento</h3>
+                <p>Tecnologia da Informação</p>
+            </article>
+        </Section>
     </main>
 
 </body>
